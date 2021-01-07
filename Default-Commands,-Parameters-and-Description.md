@@ -1,4 +1,4 @@
-## Default Commands, Parameters and Description
+
 * **/connect [port] [baudrate]**
   * Connect to a printer.
 * **/disconnect**
